@@ -1,0 +1,2 @@
+- Bugfix: Custom/Modded Dimension will not crash the game any more
+- Languages added: Español (Argentina) (es_ar), Español (España) (es_es)
