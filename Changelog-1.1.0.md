@@ -1,0 +1,1 @@
+- Chinese (zh_cn) Translation added
