@@ -1,0 +1,5 @@
+- Torches added that prevent spawning of hostile mobs: Small Torch, Medium Torch, Grand Torch, Mega Torch
+- Torch added that muffles sound: Sound Muffling Torch
+- Torch added that prevent spawning of all mobs: Alone Torch
+- Torch added that prevent or allow spawning of egg items
+- Added that an option in the config exists with which can be changed, that egg spawning is disabled by and the torch enables it and that egg spawning is allowed and the torch disable it.
