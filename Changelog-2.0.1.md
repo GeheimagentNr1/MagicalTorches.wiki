@@ -1,0 +1,2 @@
+- Fixed Mining of Alone Torch and Bat Torch, a wooden Pickaxe or better is now needed to mine it
+- Fixed effective Mining of all other, with an Axe they can be mined faster
