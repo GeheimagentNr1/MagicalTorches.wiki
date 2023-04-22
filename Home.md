@@ -1,7 +1,7 @@
 Welcome to the Magical Torches wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/magical-torches).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/magical-torches) and [Modrinth](https://modrinth.com/mod/magical-torches).  
 
 ## Versions
 * [[1.X.X]]
