@@ -1,0 +1,9 @@
+- Prepared compatibility for minecraft version 1.21.2+ (Minecraft 1.21.1 only)
+- Add compatibility for minecraft version 1.21.2 - 1.21.4
+- Add compatibility for minecraft version 1.21.5
+- Add compatibility for minecraft version 1.21.6 - 1.21.10
+- Add compatibility for minecraft version 1.21.11
+- Add compatibility for minecraft version 26.1 - 26.3
+- Fixed the recipes of the sound muffling, small, medium, grand and mega torch (they used outdated forge tags and could not be crafted). (all Minecraft versions except 1.21.1)
+- Torches placed in worlds of older Minecraft versions keep working: the stored torch positions are migrated to the new save format when the world is loaded. (Minecraft 1.21.6 - 1.21.11 only)
+- Torches placed in worlds of older Minecraft versions keep working: the stored torch positions are migrated to the new save format and file when the world is loaded. (Minecraft 26.1 - 26.3 only)
